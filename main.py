@@ -15,7 +15,7 @@ while restart=='так' or restart=='Так':
             elif guess > secret_number:
                 print('загадане число менше')
             else:
-                print('Вітаю!', nickname, 'Ви вгадали число! Кількість спроб:', attempts)
+                print('Вітаю!' , nickname, ',' 'Ви вгадали число! Кількість спроб:', attempts)
                 break
         else:
             print('Помилка! Введіть ціле число!')
