@@ -10,3 +10,10 @@ while restart=='так' or restart=='Так':
         if user_input.isdigit():
             guess = int(user_input)
             attempts += 1
+            if guess < secret_number:
+                print('загадане число більше')
+            elif guess > secret_number:
+                print('загадане число менше')
+            else:
+                print('Вітаю!', nickname, 'Ви вгадали число! Кількість спроб:', attempts)
+                break
