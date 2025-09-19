@@ -19,3 +19,5 @@ while restart=='так' or restart=='Так':
                 break
         else:
             print('Помилка! Введіть ціле число!')
+    restart = input('Бажаєте зіграти ще раз? (введіть так або ні)')
+    print('Кінець гри!')
