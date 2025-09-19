@@ -17,3 +17,5 @@ while restart=='так' or restart=='Так':
             else:
                 print('Вітаю!', nickname, 'Ви вгадали число! Кількість спроб:', attempts)
                 break
+        else:
+            print('Помилка! Введіть ціле число!')
